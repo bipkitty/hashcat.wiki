@@ -1,4 +1,4 @@
-## Lost Seed Words or Passphrase?
+### Purpose
 This software is the **fastest, open-source, GPU-optimized** method of recovering bitcoin wallets when missing some seed words and/or passphrase.  Existing bitcoin wallet crackers are CPU-limited or only work for "[brain wallets](https://en.bitcoin.it/wiki/Brainwallet)" which have been deprecated since 2013 with the release of the [BIP-39 mnemonic seed](https://en.bitcoin.it/wiki/BIP_0039) standard.
 
 We leverage [hashcat](https://hashcat.net/wiki/doku.php?id=hashcat) which is the world’s fastest and most advanced password recovery tool.  Hashcat supports multiple GPUs and allows specifying various dictionaries, character sets, and rules for guessing lost passphrases.
